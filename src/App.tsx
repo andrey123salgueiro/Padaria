@@ -46,7 +46,7 @@ export default function App() {
   );
 
   return (
-    <div className="min-h-screen bg-[#FAF8F5] text-[#1C1612]">
+    <div className="min-h-screen bg-[#FCF7F0] text-[#3D2C24]">
       <Navbar bagCount={bagCount} onOpenBag={() => setDrawerOpen(true)} />
 
       <main>
