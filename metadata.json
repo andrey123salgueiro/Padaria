@@ -1,0 +1,8 @@
+{
+  "name": "Padaria Pão Doce — Arapongas, PR",
+  "description": "Padaria artesanal no Conjunto Novo Centauro II em Arapongas, PR. Pão francês quentinho, pão doce, bolos caseiros e café fresco até as 20h.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
