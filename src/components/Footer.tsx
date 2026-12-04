@@ -15,9 +15,6 @@ export function Footer() {
           <a href="#cardapio" className="hover:text-[#3D2C24]">
             Cardápio
           </a>
-          <a href="#fornadas" className="hover:text-[#3D2C24]">
-            Fornadas
-          </a>
           <a href="#avaliacoes" className="hover:text-[#3D2C24]">
             Avaliações
           </a>

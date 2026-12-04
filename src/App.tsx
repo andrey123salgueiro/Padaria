@@ -5,7 +5,6 @@ import { LocationSection } from './components/LocationSection';
 import { MenuShowcase } from './components/MenuShowcase';
 import { Navbar } from './components/Navbar';
 import { type BagEntry, OrderDrawer } from './components/OrderDrawer';
-import { PeakHoursSection } from './components/PeakHoursSection';
 import { ReviewsSection } from './components/ReviewsSection';
 import { BAKERY_MENU, type BakeryItem } from './data/bakeryData';
 
@@ -56,7 +55,6 @@ export default function App() {
           bagQuantities={bagQuantities}
           onOpenBag={() => setDrawerOpen(true)}
         />
-        <PeakHoursSection />
         <ReviewsSection />
         <LocationSection />
       </main>

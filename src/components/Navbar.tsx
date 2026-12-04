@@ -10,7 +10,6 @@ interface NavbarProps {
 
 const NAV_ITEMS = [
   { href: '#cardapio', label: 'Cardápio' },
-  { href: '#fornadas', label: 'Fornadas' },
   { href: '#avaliacoes', label: 'Avaliações' },
   { href: '#localizacao', label: 'Localização' },
 ];

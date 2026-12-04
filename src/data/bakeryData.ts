@@ -117,6 +117,7 @@ export const BAKERY_MENU: BakeryItem[] = [
       'Assado na hora com queijo curado, casquinha firme por fora e interior leve e aerado.',
     price: 3.5,
     unit: 'unidade',
+    image: '/src/assets/images/item_pao_de_queijo_1796391426240.jpg',
     svgVariant: 'cheese-bread',
   },
   {
@@ -129,6 +130,7 @@ export const BAKERY_MENU: BakeryItem[] = [
       'Café moído passado na hora, servido puro ou com leite vaporizado bem quente no balcão.',
     price: 5.0,
     unit: 'copo 180ml',
+    image: '/src/assets/images/item_cafe_coado_pingado_1796391426689.jpg',
     svgVariant: 'coffee',
   },
 ];
